@@ -1,0 +1,11 @@
+User Interface (main_window.py)
+         ↓
+Configuration (config.py) ←→ config.json
+         ↓
+Translation (i18n.py) ←→ assets/translations/
+         ↓
+Scan Request → Scanner (scanner.py) → File System
+         ↓
+Results → Cleaner (cleaner.py) → Clean Files
+         ↓
+Update UI ← Show Results/Status

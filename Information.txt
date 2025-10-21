@@ -1,0 +1,130 @@
+╔════════════════════════════════════════════════════════════════╗
+║ MAGNUM - INFORMATION ║
+║ Shortcut Virus Cleaner v1.0.0 ║
+╚════════════════════════════════════════════════════════════════╝
+
+▌ BASIC INFORMATION
+──────────────────────────────────────────────────────────────────
+Product: MAGNUM - Shortcut Virus Cleaner
+Version: 1.0.0
+Developer: Raptor96
+Release Date: December 2024
+License: MIT License
+Website: www.nixom.ir
+Email: Raptor96@nixom.ir
+
+▌ SYSTEM REQUIREMENTS
+──────────────────────────────────────────────────────────────────
+Operating System: Windows 7, 8, 10, 11 (64-bit recommended)
+Python Version: 3.8+ (for source version)
+RAM: 2GB minimum, 4GB recommended
+Storage: 100MB free space
+Permissions: Administrator rights (recommended)
+
+▌ FEATURES OVERVIEW
+──────────────────────────────────────────────────────────────────
+✓ Advanced Shortcut Virus Detection
+✓ System-wide Deep Scanning
+✓ Multi-language Support (EN/FA/RU/AR)
+✓ Professional User Interface
+✓ Real-time Threat Analysis
+✓ Process Monitoring
+✓ System Integrity Checking
+✓ Backup and Quarantine System
+✓ Detailed Logging
+✓ Portable Operation
+
+▌ SUPPORTED THREATS
+──────────────────────────────────────────────────────────────────
+• Shortcut Viruses (.lnk files)
+• Autorun.inf Malware
+• Hidden System Files
+• Suspicious Executables
+• Script-based Threats (.vbs, .bat, .cmd)
+• Double Extension Files
+• Process-based Threats
+
+▌ LANGUAGES SUPPORTED
+──────────────────────────────────────────────────────────────────
+
+English (Default) - Complete
+
+Persian (فارسی) - Complete (RTL)
+
+Russian (Русский) - Complete
+
+Arabic (العربية) - Complete (RTL)
+
+▌ FILE STRUCTURE
+──────────────────────────────────────────────────────────────────
+MAGNUM.exe Main executable
+config.json User settings
+src/ui/ User interface components
+src/core/ Scanning and security engines
+src/utils/ Utilities and helpers
+src/assets/translations/ Language files
+src/assets/icons/ Application icons
+logs/ Operation logs
+
+▌ QUICK START GUIDE
+──────────────────────────────────────────────────────────────────
+
+Run MAGNUM.exe as Administrator
+
+Select your preferred language
+
+Choose scan type (Quick/Full/Custom)
+
+Review detected threats
+
+Clean or quarantine malicious files
+
+Check security dashboard for system status
+
+▌ COMMAND LINE USAGE
+──────────────────────────────────────────────────────────────────
+For advanced users, MAGNUM supports command-line options:
+
+MAGNUM.exe --quick-scan # Perform quick scan
+MAGNUM.exe --full-scan # Perform full system scan
+MAGNUM.exe --silent # Silent mode with auto-clean
+MAGNUM.exe --log-level debug # Set log level
+
+▌ TROUBLESHOOTING
+──────────────────────────────────────────────────────────────────
+Issue: Application won't start
+Solution: Run as Administrator, check Windows compatibility
+
+Issue: Scan not detecting threats
+Solution: Ensure running as Admin, check file permissions
+
+Issue: Language not changing
+Solution: Verify .qm files in translations folder
+
+Issue: Cleaning fails
+Solution: Check if files are in use, try quarantine mode
+
+▌ CONTACT & SUPPORT
+──────────────────────────────────────────────────────────────────
+Developer: Raptor96
+GitHub: github.com/EbiRom96
+Website: www.nixom.ir
+Email: Raptor96@nixom.ir
+Backup Email: Orion.GodRaptor@hotmail.com
+
+▌ LEGAL INFORMATION
+──────────────────────────────────────────────────────────────────
+This software is provided "as-is" without any warranties.
+Users are responsible for backing up important data before use.
+The developer is not liable for any data loss or system damage.
+
+▌ DONATION INFORMATION
+──────────────────────────────────────────────────────────────────
+Support continued development of MAGNUM:
+
+BTC: bc1qjnqf6wcmzj7syz0cdacaa7stvs856nmw8he3us
+ETH: 0x4408ec59a30c4415975f11f8d78436531e7d37d7
+LTC: ltc1qrjlmezhdkmgca7u9me7g9zszyxpu9kk6syhwxt
+USDT: 0x4408ec59a30c4415975f11f8d78436531e7d37d7
+
+──────────────────────────────────────────────────────────────────

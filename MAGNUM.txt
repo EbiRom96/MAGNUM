@@ -1,0 +1,22 @@
+MAGNUM/
+├── src/
+│   ├── main.py
+│   ├── ui/
+│   │   ├── main_window.py
+│   │   ├── resources.py
+│   │   └── styles/
+│   ├── core/
+│   │   ├── scanner.py
+│   │   ├── cleaner.py
+│   │   └── security.py
+│   ├── utils/
+│   │   ├── i18n.py
+│   │   ├── helpers.py
+│   │   └── config.py
+│   └── assets/
+│       ├── icons/
+│       ├── translations/
+│       └── fonts/
+├── requirements.txt
+├── build.py
+└── README.md
